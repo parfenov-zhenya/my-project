@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Физика — ЕГЭ-Помощник</title>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+
+  <header>
+    <h1>Физика</h1>
+    <p>Основные формулы и законы кодификатора с привязкой к заданиям ЕГЭ</p>
+  </header>
+
+  <main>
+    <a href="index.html" class="back-btn">← Вернуться на главную страницу</a>
+
+    <div class="topic-nav">
+      <a href="#mechanics" class="topic-link">Механика</a>
+      <a href="#mkt" class="topic-link">МКТ и термодинамика</a>
+      <a href="#electro" class="topic-link">Электродинамика</a>
+      <a href="#optics" class="topic-link">Оптика и квантовая физика</a>
+    </div>
+
+    <!-- РАЗДЕЛ 1 -->
+    <h2 id="mechanics" class="section-title">Раздел 1. Механика</h2>
+    <p class="section-subtitle">
+      Поможет в заданиях <b>№ 1–6</b> (первая часть) и расчётных задачах второй части <b>№ 22, 26</b>.
+    </p>
+    <div class="cards-grid">
+      <div class="formula-card">
+        <span class="tag">Динамика • Задания 2, 26</span>
+        <h3>Второй закон Ньютона</h3>
+        <div class="formula-box">
+          $$\vec{F} = m\vec{a}$$
+        </div>
+        <p class="formula-desc">
+          Где \(F\) — равнодействующая сила (Н), \(m\) — масса тела (кг), \(a\) — ускорение (\(\text{м/с}^2\)).
+        </p>
+      </div>
+
+      <div class="formula-card">
+        <span class="tag">Кинематика • Задания 1, 5</span>
+        <h3>Путь при равноускоренном движении</h3>
+        <div class="formula-box">
+          $$S = v_0 t + \frac{at^2}{2}$$
+        </div>
+        <p class="formula-desc">
+          Где \(v_0\) — начальная скорость (м/с), \(t\) — время движения (с), \(a\) — ускорение (\(\text{м/с}^2\)).
+        </p>
+      </div>
+
+      <div class="formula-card">
+        <span class="tag">Законы сохранения • Задания 3, 22, 26</span>
+        <h3>Кинетическая и потенциальная энергия</h3>
+        <div class="formula-box">
+          $$E_k = \frac{mv^2}{2}, \quad E_p = mgh$$
+        </div>
+        <p class="formula-desc">
+          Где \(v\) — скорость тела (м/с), \(g \approx 10\text{ м/с}^2\), \(h\) — высота над нулевым уровнем (м).
+        </p>
+      </div>
+
+      <div class="formula-card">
+        <span class="tag">Гравитация • Задания 2, 6</span>
+        <h3>Закон всемирного тяготения</h3>
+        <div class="formula-box">
+          $$F = G\frac{m_1 m_2}{r^2}$$
+        </div>
+        <p class="formula-desc">
+          Где \(G = 6{,}67 \cdot 10^{-11}\text{ Н}\cdot\text{м}^2/\text{кг}^2\) — гравитационная постоянная, \(r\) — расстояние между центрами тел.
+        </p>
+      </div>
+    </div>
+
+    <!-- РАЗДЕЛ 2 -->
+    <h2 id="mkt" class="section-title">Раздел 2. МКТ и термодинамика</h2>
+    <p class="section-subtitle">
+      Поможет в заданиях <b>№ 7–10</b> (первая часть) и задачах повышенной сложности <b>№ 21, 24</b>.
+    </p>
+    <div class="cards-grid">
+      <div class="formula-card">
+        <span class="tag">Идеальный газ • Задания 7, 9, 24</span>
+        <h3>Уравнение Менделеева — Клапейрона</h3>
+        <div class="formula-box">
+          $$pV = \nu R T = \frac{m}{M} R T$$
+        </div>
+        <p class="formula-desc">
+          Где \(p\) — давление (Па), \(V\) — объём (\(\text{м}^3\)), \(R = 8{,}31\text{ Дж/(моль}\cdot\text{К)}\), \(T\) — абсолютная температура (К).
+        </p>
+      </div>
+
+      <div class="formula-card">
+        <span class="tag">Термодинамика • Задания 8, 10, 24</span>
+        <h3>Первый закон термодинамики</h3>
+        <div class="formula-box">
+          $$Q = \Delta U + A$$
+        </div>
+        <p class="formula-desc">
+          Количество теплоты \(Q\), переданное системе, идёт на изменение внутренней энергии \(\Delta U\) и совершение газом работы \(A\).
+        </p>
+      </div>
+    </div>
+
+    <!-- РАЗДЕЛ 3 -->
+    <h2 id="electro" class="section-title">Раздел 3. Электродинамика</h2>
+    <p class="section-subtitle">
+      Поможет в заданиях <b>№ 11–15</b> (первая часть) и задачах второй части <b>№ 23, 25</b>.
+    </p>
+    <div class="cards-grid">
+      <div class="formula-card">
+        <span class="tag">Постоянный ток • Задания 12, 14, 25</span>
+        <h3>Закон Ома для участка и полной цепи</h3>
+        <div class="formula-box">
+          $$I = \frac{U}{R}, \quad I = \frac{\mathcal{E}}{R + r}$$
+        </div>
+        <p class="formula-desc">
+          Где \(I\) — сила тока (А), \(U\) — напряжение (В), \(\mathcal{E}\) — ЭДС источника (В), \(R\) и \(r\) — внешнее и внутреннее сопротивления (Ом).
+        </p>
+      </div>
+
+      <div class="formula-card">
+        <span class="tag">Магнетизм • Задания 13, 15, 25</span>
+        <h3>Сила Ампера и сила Лоренца</h3>
+        <div class="formula-box">
+          $$F_A = I B l \sin\alpha, \quad F_L = q v B \sin\alpha$$
+        </div>
+        <p class="formula-desc">
+          Где \(B\) — магнитная индукция (Тл), \(l\) — длина проводника (м), \(q\) — заряд частицы (Кл). Направление определяют по правилу левой руки.
+        </p>
+      </div>
+    </div>
+
+    <!-- РАЗДЕЛ 4 -->
+    <h2 id="optics" class="section-title">Раздел 4. Оптика и квантовая физика</h2>
+    <p class="section-subtitle">
+      Поможет в заданиях <b>№ 13–17</b> (первая часть) и задачах по оптике и фотоэффекту <b>№ 23, 25</b>.
+    </p>
+    <div class="cards-grid">
+      <div class="formula-card">
+        <span class="tag">Геометрическая оптика • Задания 14, 23</span>
+        <h3>Формула тонкой линзы</h3>
+        <div class="formula-box">
+          $$\pm \frac{1}{F} = \frac{1}{d} \pm \frac{1}{f}$$
+        </div>
+        <p class="formula-desc">
+          Где \(F\) — фокусное расстояние (м), \(d\) — расстояние от предмета до линзы, \(f\) — расстояние от линзы до изображения.
+        </p>
+      </div>
+
+      <div class="formula-card">
+        <span class="tag">Квантовая физика • Задания 16, 17, 25</span>
+        <h3>Уравнение Эйнштейна для фотоэффекта</h3>
+        <div class="formula-box">
+          $$h\nu = A_{\text{вых}} + \frac{mv_{\max}^2}{2}$$
+        </div>
+        <p class="formula-desc">
+          Где \(h = 6{,}63 \cdot 10^{-34}\text{ Дж}\cdot\text{с}\) — постоянная Планка, \(\nu\) — частота света (Гц), \(A_{\text{вых}}\) — работа выхода электрона.
+        </p>
+      </div>
+    </div>
+  </main>
+
+  <a href="#top" class="scroll-top-btn">↑ Наверх</a>
+
+  <footer>
+    <p>Индивидуальный проект по информатике • 2026</p>
+  </footer>
+
+  <script>
+    renderMathInElement(document.body);
+  </script>
+
+</body>
+</html>

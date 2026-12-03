@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Информатика — ЕГЭ-Помощник</title>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+
+  <header>
+    <h1>Информатика</h1>
+    <p>Формулы кодирования, алгебра логики и готовые шаблоны кода на Python</p>
+  </header>
+
+  <main>
+    <a href="index.html" class="back-btn">← Вернуться на главную страницу</a>
+
+    <div class="topic-nav">
+      <a href="#coding" class="topic-link">Кодирование информации</a>
+      <a href="#logic" class="topic-link">Алгебра логики и комбинаторика</a>
+      <a href="#python" class="topic-link">Шпаргалки Python</a>
+    </div>
+
+    <!-- РАЗДЕЛ 1 -->
+    <h2 id="coding" class="section-title">Раздел 1. Кодирование информации</h2>
+    <p class="section-subtitle">
+      Поможет в заданиях <b>№ 4</b> (условие Фано), <b>№ 7</b> (изображения и звук) и <b>№ 11</b> (объём паролей и идентификаторов).
+    </p>
+    <div class="cards-grid">
+      <div class="formula-card">
+        <span class="tag">Изображения • Задание 7</span>
+        <h3>Объём графического файла</h3>
+        <div class="formula-box">
+          $$I = K \cdot i, \quad N = 2^i$$
+        </div>
+        <p class="formula-desc">
+          Где \(I\) — объём файла (бит), \(K\) — ширина \(\times\) высота в пикселях, \(i\) — глубина цвета (бит), \(N\) — количество цветов.
+        </p>
+      </div>
+
+      <div class="formula-card">
+        <span class="tag">Звук • Задание 7</span>
+        <h3>Объём звукового файла</h3>
+        <div class="formula-box">
+          $$I = f \cdot i \cdot t \cdot k$$
+        </div>
+        <p class="formula-desc">
+          Где \(f\) — частота дискретизации (Гц), \(i\) — разрешение (бит), \(t\) — время записи (с), \(k\) — число каналов (моно = 1, стерео = 2).
+        </p>
+      </div>
+
+      <div class="formula-card">
+        <span class="tag">Количество информации • Задания 4, 11</span>
+        <h3>Формула Хартли</h3>
+        <div class="formula-box">
+          $$N = 2^i \implies i = \lceil \log_2 N \rceil$$
+        </div>
+        <p class="formula-desc">
+          Где \(N\) — мощность алфавита, \(i\) — вес одного символа в битах (округляется всегда в большую сторону до целого).
+        </p>
+      </div>
+
+      <div class="formula-card">
+        <span class="tag">Единицы измерения • Задания 7, 11</span>
+        <h3>Перевод объёма данных</h3>
+        <div class="formula-box">
+          $$1\text{ байт} = 8\text{ бит} = 2^3\text{ бит}$$
+          $$1\text{ Кбайт} = 1024\text{ байт} = 2^{10}\text{ байт}$$
+        </div>
+        <p class="formula-desc">
+          При подсчёте объёма одного пароля или номера в задании 11 общее число бит округляют до целых байтов вверх.
+        </p>
+      </div>
+    </div>
+
+    <!-- РАЗДЕЛ 2 -->
+    <h2 id="logic" class="section-title">Раздел 2. Алгебра логики и комбинаторика</h2>
+    <p class="section-subtitle">
+      Поможет в заданиях <b>№ 2</b> (таблицы истинности), <b>№ 8</b> (комбинаторика слов) и <b>№ 15</b> (логические выражения).
+    </p>
+    <div class="cards-grid">
+      <div class="formula-card">
+        <span class="tag">Алгебра логики • Задания 2, 15</span>
+        <h3>Замена логических операций в Python</h3>
+        <div class="formula-box code-box">A → B   это   (A &lt;= B)
+A ≡ B   это   (A == B)
+¬A      это   (not A)</div>
+        <p class="formula-desc">
+          Обязательно бери импликацию <code>(x &lt;= y)</code> в скобки, так как приоритет операций в Python отличается от алгебры логики.
+        </p>
+      </div>
+
+      <div class="formula-card">
+        <span class="tag">Комбинаторика • Задание 8</span>
+        <h3>Перебор слов и перестановок</h3>
+        <div class="formula-box code-box">from itertools import product, permutations
+
+product('АБВ', repeat=4)  # с повторами
+permutations('АБВГ')      # без повторов</div>
+        <p class="formula-desc">
+          Модуль <code>itertools</code> позволяет за 5 строк перебрать все возможные комбинации букв или цифр по условию задачи.
+        </p>
+      </div>
+    </div>
+
+    <!-- РАЗДЕЛ 3 -->
+    <h2 id="python" class="section-title">Раздел 3. Шпаргалки Python</h2>
+    <p class="section-subtitle">
+      Поможет в заданиях <b>№ 5</b> (анализ алгоритмов), <b>№ 12</b> (редактор строк) и <b>№ 14</b> (системы счисления).
+    </p>
+    <div class="cards-grid">
+      <div class="formula-card">
+        <span class="tag">Системы счисления • Задания 5, 14</span>
+        <h3>Перевод из любой СС в десятичную</h3>
+        <div class="formula-box code-box">int('10110', 2)  # вернёт 22
+int('1A', 16)    # вернёт 26</div>
+        <p class="formula-desc">
+          Функция <code>int(строка, основание)</code> работает для любых систем счисления от 2 до 36.
+        </p>
+      </div>
+
+      <div class="formula-card">
+        <span class="tag">Анализ алгоритмов • Задания 5, 14</span>
+        <h3>Стандартные функции перевода из 10-чной СС</h3>
+        <div class="formula-box code-box">bin(10)[2:]  # '1010' (двоичная)
+oct(10)[2:]  # '12' (восьмеричная)
+hex(10)[2:]  # 'a' (шестнадцатеричная)</div>
+        <p class="formula-desc">
+          Срез <code>[2:]</code> отбрасывает служебные префиксы <code>0b</code>, <code>0o</code> и <code>0x</code> в начале строки.
+        </p>
+      </div>
+    </div>
+  </main>
+
+  <a href="#top" class="scroll-top-btn">↑ Наверх</a>
+
+  <footer>
+    <p>Индивидуальный проект по информатике • 2026</p>
+  </footer>
+
+  <script>
+    renderMathInElement(document.body);
+  </script>
+
+</body>
+</html>
