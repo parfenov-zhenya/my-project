@@ -15,7 +15,7 @@
 
   <header>
     <h1>Профильная математика</h1>
-    <p>Ключевые формулы алгебры и геометрии с привязкой к заданиям ЕГЭ</p>
+    <p>Полный справочник формул для всей первой части (№ 1–12) и ключевых заданий второй части</p>
   </header>
 
   <main>
@@ -23,10 +23,9 @@
 
     <div class="topic-nav">
       <a href="#algebra" class="topic-link">Алгебра и тригонометрия</a>
-      <a href="#calculus" class="topic-link">Производная и функции</a>
+      <a href="#calculus" class="topic-link">Производная и графики</a>
       <a href="#geometry" class="topic-link">Геометрия и стереометрия</a>
       <a href="#prob" class="topic-link">Вероятность и задачи</a>
-
     </div>
 
     <!-- РАЗДЕЛ 1 -->
@@ -81,26 +80,15 @@
         </p>
       </div>
     </div>
-          <div class="formula-card">
-        <span class="tag">Графики функций • Задание 11</span>
-        <h3>Прямая и парабола</h3>
-        <div class="formula-box">
-          $$y = kx + b, \quad y = ax^2 + bx + c$$
-        </div>
-        <p class="formula-desc">
-          Для прямой: \(k = \tg\alpha\), \(b\) — точка пересечения с осью \(Oy\). Для параболы: координата вершины \(x_0 = -\frac{b}{2a}\).
-        </p>
-      </div>
-
 
     <!-- РАЗДЕЛ 2 -->
-    <h2 id="calculus" class="section-title">Раздел 2. Производная и функции</h2>
+    <h2 id="calculus" class="section-title">Раздел 2. Производная и графики функций</h2>
     <p class="section-subtitle">
-      Поможет в заданиях <b>№ 8</b> (графики и касательные), <b>№ 12</b> (экстремумы) и <b>№ 18</b> (параметры).
+      Поможет в заданиях <b>№ 8</b> (касательные), <b>№ 11</b> (графики функций), <b>№ 12</b> (экстремумы) и <b>№ 18</b> (параметры).
     </p>
     <div class="cards-grid">
       <div class="formula-card">
-        <span class="tag">Графики • Задание 8</span>
+        <span class="tag">Касательная • Задание 8</span>
         <h3>Геометрический смысл производной</h3>
         <div class="formula-box">
           $$f'(x_0) = \tg\alpha = k$$
@@ -120,6 +108,17 @@
           Для поиска точек максимума и минимума нужно приравнять производную \(f'(x)\) к нулю и определить знаки на интервалах.
         </p>
       </div>
+
+      <div class="formula-card">
+        <span class="tag">Графики функций • Задание 11</span>
+        <h3>Прямая и парабола</h3>
+        <div class="formula-box">
+          $$y = kx + b, \quad y = ax^2 + bx + c$$
+        </div>
+        <p class="formula-desc">
+          Для прямой: \(k = \tg\alpha\), \(b\) — точка пересечения с осью \(Oy\). Для параболы: координата вершины \(x_0 = -\frac{b}{2a}\).
+        </p>
+      </div>
     </div>
 
     <!-- РАЗДЕЛ 3 -->
@@ -136,6 +135,17 @@
         </div>
         <p class="formula-desc">
           Где \(a, b, c\) — стороны треугольника, \(\gamma\) — угол между сторонами \(a\) и \(b\).
+        </p>
+      </div>
+
+      <div class="formula-card">
+        <span class="tag">Планиметрия • Задание 1</span>
+        <h3>Площади треугольника и трапеции</h3>
+        <div class="formula-box">
+          $$S_{\triangle} = \frac{1}{2} a h = \frac{1}{2} a b \sin\gamma, \quad S_{\text{трап}} = \frac{a + b}{2} \cdot h$$
+        </div>
+        <p class="formula-desc">
+          Где \(a, b\) — стороны (или основания трапеции), \(h\) — высота, \(\gamma\) — угол между сторонами \(a\) и \(b\).
         </p>
       </div>
 
@@ -169,6 +179,58 @@
         </div>
         <p class="formula-desc">
           Где \(R\) — радиус шара (сферы). Часто встречается в задачах на комбинацию тел (шар вписан в цилиндр или куб).
+        </p>
+      </div>
+    </div>
+
+    <!-- РАЗДЕЛ 4 -->
+    <h2 id="prob" class="section-title">Раздел 4. Вероятность и текстовые задачи</h2>
+    <p class="section-subtitle">
+      Поможет в заданиях <b>№ 4</b> (простая вероятность), <b>№ 5</b> (сложная вероятность) и <b>№ 10</b> (движение, работа, проценты).
+    </p>
+    <div class="cards-grid">
+      <div class="formula-card">
+        <span class="tag">Вероятность • Задание 4</span>
+        <h3>Классическое определение вероятности</h3>
+        <div class="formula-box">
+          $$P(A) = \frac{m}{n}$$
+        </div>
+        <p class="formula-desc">
+          Где \(m\) — число благоприятных исходов, \(n\) — общее число всех равновозможных исходов. Всегда \(0 \le P(A) \le 1\).
+        </p>
+      </div>
+
+      <div class="formula-card">
+        <span class="tag">Сложная вероятность • Задание 5</span>
+        <h3>Сложение и умножение вероятностей</h3>
+        <div class="formula-box">
+          $$P(A \text{ и } B) = P(A) \cdot P(B)$$
+          $$P(A \text{ или } B) = P(A) + P(B) - P(A \text{ и } B)$$
+        </div>
+        <p class="formula-desc">
+          Первая формула работает для независимых событий («И» → умножай), вторая — для совместных («ИЛИ» → складывай).
+        </p>
+      </div>
+
+      <div class="formula-card">
+        <span class="tag">Текстовые задачи • Задание 10</span>
+        <h3>Движение по воде и средняя скорость</h3>
+        <div class="formula-box">
+          $$v_{\text{ср}} = \frac{S_{\text{весь}}}{t_{\text{всё}}}, \quad v_{\text{по теч}} = v_{\text{соб}} + v_{\text{теч}}$$
+        </div>
+        <p class="formula-desc">
+          Важно: средняя скорость <b>не равна</b> среднему арифметическому скоростей — всегда дели весь путь на всё время!
+        </p>
+      </div>
+
+      <div class="formula-card">
+        <span class="tag">Текстовые задачи • Задание 10</span>
+        <h3>Совместная работа</h3>
+        <div class="formula-box">
+          $$A = P \cdot t, \quad P_{\text{общ}} = P_1 + P_2$$
+        </div>
+        <p class="formula-desc">
+          Где \(A\) — объём работы (если он не указан в условии, принимай \(A = 1\)), \(P\) — производительность, \(t\) — время.
         </p>
       </div>
     </div>
